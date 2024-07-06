@@ -1,0 +1,6 @@
+```LaTeX
+\documentclass[a4paper,12pt]{article}
+\begin{document}
+    Hello World!
+\end{document}
+```
