@@ -1,1 +1,1 @@
-Welcome to the LaTeX-helper wiki!
+refering [Getting Started with LaTeX](https://www.maths.tcd.ie/~dwilkins/LaTeXPrimer/)
