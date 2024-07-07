@@ -30,3 +30,28 @@ it works
 
 ### `{` && `}`
 
+limit a scope let control sequence working
+
+### `$`
+
+is used when embedding mathematical expressions in paragraphs of ordinary text in order to change into and out of `mathematics mode'
+
+### `^`, `_`
+
+used in mathematical expressions to produce superscripts and subscripts respectively
+
+### `%`
+
+latex comment symbol
+
+### `~`
+
+### `#`
+
+is used to specify arguments in definitions of control sequences. The special character & is used when typesetting tables in order to separate entries in different columns
+
+1. Defining a macro with parameters
+2. Defining custom environments
+3. Referring to parameters in the body of a macro or environment
+
+### `&`
