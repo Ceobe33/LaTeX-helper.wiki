@@ -1,3 +1,2 @@
-Refering articles[^1]
-
-[^1]: [Getting Started with LaTeX](https://www.maths.tcd.ie/~dwilkins/LaTeXPrimer/)
+Refering articles  
+[Getting Started with LaTeX](https://www.maths.tcd.ie/~dwilkins/LaTeXPrimer/)
