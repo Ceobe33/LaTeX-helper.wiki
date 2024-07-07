@@ -5,8 +5,9 @@
 
 After backslash symbol is in latex program code generally. That means didn't find in it when facing undefined control sequence. Check capital status or lookup a right typesetting.  
 
+### For example
 Just like let ceobe attack you will and must say Attack, not other atech ataik balabala  
-if you say Attack sweety ceobe will enemy killing:  
+if you say Attack sweety ceobe will killing enemies:  
 ![skill_1](https://github.com/Ceobe33/LaTeX-helper/assets/72852768/64dfcb72-4315-4e70-9486-7705ff0d3dde)
 
 or she will staring the air blankly:  
